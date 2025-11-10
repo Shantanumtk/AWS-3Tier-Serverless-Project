@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+mangum
+SQLAlchemy
+psycopg2-binary
+boto3
+pydantic[email]
+email-validator

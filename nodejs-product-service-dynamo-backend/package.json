@@ -1,0 +1,16 @@
+{
+  "name": "node-product-service-dynamodb",
+  "version": "1.0.0",
+  "description": "Product CRUD service on AWS Lambda using Node.js and DynamoDB",
+  "main": "src/handler.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/handler.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.645.0",
+    "@aws-sdk/lib-dynamodb": "^3.645.0",
+    "@aws-sdk/client-secrets-manager": "^3.645.0",
+    "cors": "^2.8.5"
+  }
+}
